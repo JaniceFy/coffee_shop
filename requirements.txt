@@ -1,4 +1,6 @@
 DjangoDjango==5.2.7
 Pillow==12.0.0
 crispy-tailwind==1.0.3
-djangorestframework-3.16.1
+djangorestframework==3.16.1
+django-environ==0.12.0
+psycopg2-binary==2.9.11
